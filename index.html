@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="A simple personal website, ready to grow.">
+<title>My Corner of the Web</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header"><a class="wordmark" href="#top">MY<span>.</span>SPACE</a><nav aria-label="Main navigation"><a href="#about">About</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav></header>
+<main id="top">
+<section class="hero"><p class="eyebrow">A little space on the internet</p><h1>Hello, world.<br><span>This is my corner.</span></h1><p class="intro">I’m learning, building, and collecting ideas. This site is a starting point, and it will grow as I do.</p><a class="button" href="#about">Take a look <span aria-hidden="true">↓</span></a><div class="orbit orbit-one" aria-hidden="true"></div><div class="orbit orbit-two" aria-hidden="true"></div></section>
+<section class="content-grid" id="about"><div class="section-label"><span>01</span> ABOUT</div><div class="section-copy"><h2>Made to be yours.</h2><p>Replace this with a few lines about yourself: what you’re studying, what you enjoy making, or what you’re curious about right now.</p></div></section>
+<section class="content-grid" id="projects"><div class="section-label"><span>02</span> PROJECTS</div><div class="section-copy"><h2>Things I’m working on.</h2><div class="project-card"><span class="project-number">01 / FIRST PROJECT</span><p>Your next idea goes here. Add a short description and a link when it’s ready.</p><span class="arrow" aria-hidden="true">↗</span></div></div></section>
+<section class="contact" id="contact"><p class="eyebrow">Have a question or an idea?</p><h2>Let’s say hello.</h2><a href="mailto:hello@example.com">hello@example.com <span aria-hidden="true">↗</span></a><p class="edit-note">Remember to replace this placeholder email before publishing.</p></section>
+</main>
+<footer><span>Made with curiosity.</span><span>© <span id="year"></span></span></footer>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body></html>
